@@ -7,6 +7,7 @@
     - 「サイバーエージェント全体にXR技術を啓蒙し、新たな事業の種を育てる」     
 
 - XRエンジニア/XRディレクター/コミュニティリーダー
+- 一般社団法人イワケンラボ 代表理事 (2026.04~)
 - 株式会社サイバーエージェント入社 (2018.04~現在)
   - AI事業本部 XR研究所 所長 / XRエンジニア (2024.04~)
   - 株式会社CyberHuman Productions出向 Unreal Engineエンジニア (2020.06~)
@@ -26,6 +27,7 @@
   - visionOS Engineer Meetup
   - Spatial Xperience Night
   - 3DGS Meetup
+  - [Smart Glasses Creative Lab](https://luma.com/4z6bk8y4) 共同代表
  
 # 代表作
 
@@ -35,7 +37,7 @@
 - [Apple Vision Pro追いととのう 実証プロジェクト2024](https://note.com/iwaken71/n/n3cfc89b9bfb7)
 - [Fortniteにくまモン島が公開されて5日。反応まとめ。TYCOONタグ世界3位。メディア掲載/Youtube実況/Xの声](https://note.com/iwaken71/n/nc250ddf696bf)
 - [Engineer HoloLensプレゼン2022](https://note.com/iwaken71/n/n971cacde2d49)
-- [Unity Enineer - HoloLensプレゼン2021](https://youtu.be/hMo4JAANi8w?t=856)
+- [Unity Engineer - HoloLensプレゼン2021](https://youtu.be/hMo4JAANi8w?t=856)
 - [Unity Engineer - 【アズマリム】人類みなセンパイ！【MV】2018](https://www.youtube.com/watch?v=XtlDHnWgGeM)
 
 ## 個人 
@@ -54,7 +56,7 @@
 - [note](https://note.com/iwaken71)
 - [Youtube](https://www.youtube.com/@iwakenlab)
 
-# Comunity
+# Community
 
 - [withAR](https://withar.connpass.com/) 主催・運営 2019年~2025
 - [Iwaken Lab.](https://www.iwakenlab.jp/) 主催・運営 2021年~
@@ -64,8 +66,12 @@
 - [Tokyo Node XRハッカソン](https://tokyonode.jp/sp/xrhackathon2023) ハッカソンサポーター 2023年〜
 - [東京ドーム主催enXrossハッカソン](https://www.tokyo-dome.co.jp/enxross/overview/) コミュニティサポーター 2024年
 - [Spatial Xperience Night](https://vook.vc/n/7829) 主催 2024年
+- [Smart Glasses Creative Lab](https://luma.com/4z6bk8y4) 共同代表 2026年〜
 
 # Award
+
+2026年
+- [XR Kaigi Award 2026 アクティビティ部門 Smart Glasses Creative Labが受賞](https://xrkaigi.com/news/winners-of-the-xr-kaigi-award-2026/)
 
 2025年
 - [XR Kaigi Awards 2025 アクティビティ部門 Iwaken Lab.が受賞](https://note.com/iwakenlab/n/n7ccdc98129b0)
@@ -122,8 +128,18 @@
 
 - [XR開発者集会 春の大LT大会2026 Iwaken Lab.について登壇](https://xr-developer-meeting.connpass.com/event/385619/)
 - [Made in Japan XR Project プロジェクト説明会 登壇](https://luma.com/k7s0f8m2)
-- [明治大学 先端メディアサイエンス特別講義 登壇]()
-- [鹿児島 スマートグラス×コミュニティ登壇]()
+- 明治大学 先端メディアサイエンス特別講義 登壇
+- 鹿児島 スマートグラス×コミュニティ登壇
+- [スマート眼鏡 & 3DGS Meetup in 鯖江 登壇](https://hololab.connpass.com/event/400610/)
+- Designship 2026 登壇
+- [さくらじまハウス2026 登壇](https://www.sakurajima-house.tech/)
+- 京まふ 登壇
+- [XR Kaigi 2026 XREAL企業キーノート登壇](https://xrkaigi.com/special/keynote-xreal/)
+
+- 審査員
+  - [Hack1グランプリ2026の審査員 2026/5/11](https://hack-1.com/)
+  - [全国学生対抗SFハッカソン2026の審査員 2026/6/4](https://www.nagoyatv.com/hackathon-electricsheep/)
+  - [めーてれハッカソンの審査員 2026/9/13](https://www.nagoyatv.com/hackathon-electricsheep/)
 
 ## 2025年
 
@@ -195,9 +211,6 @@
   - [UEFN.Tokyo 勉強会 03 Verse Night / ](https://uefn-community-tokyo.connpass.com/event/308762/) 
   - [UEFN.Tokyo 勉強会 02](https://uefn-community-tokyo.connpass.com/event/292903/)
 - 審査員系
-  - [Hack1グランプリ2026の審査員 2026/5/11](https://hack-1.com/)
-  - [全国学生対抗SFハッカソン2026の審査員 2026/6/4](https://www.nagoyatv.com/hackathon-electricsheep/)
-  - [めーてれハッカソンの審査員 2026/9/13](https://www.nagoyatv.com/hackathon-electricsheep/)
   - [中間発表審査員_生成AI×社会課題 Tech Conference【WAKE Career 主催】](https://wake-career.connpass.com/event/353297/) 
   - [審査員 Virtual influencer Hackathon @DiFun_vol.1](https://lu.ma/difun.hackathon)
   - [審査員 Generative AI × エンタメ｜Incubation Program「荒波~ARANAMI~」23秋](https://lu.ma/aranami_23autumn)
@@ -248,13 +261,23 @@
 - [3DGS Meetup vol.1 コアメンバー](https://3dgs-meetup.connpass.com/event/378917/)
 - [結婚式withARハッカソン(第15回・最終回)。自身の結婚式二次会でARブーケトスを実演](https://note.com/iwaken71/n/ned84aa9b91c7)
 - [Iwaken Lab. 5周年記念イベント(LT&交流会) 主催。77名参加](https://develop-5th-anniversary-website.iwakenlab.workers.dev/)
-- [Iwaken Lab. 北海道開発合宿2026 主催]()
+- [Iwaken Lab. 北海道開発合宿2026 主催](https://note.com/iwakenlab/n/n1eb004f81768)
 - [3DGS Meetup vol.2 主催。100名規模、YouTube生配信](https://www.youtube.com/watch?v=9hGiLpjgGd8)
 - [LBE VR プロトタイプ体験会 主催。AI駆動開発によるVRコンテンツ制作](https://note.com/iwakenlab/n/nb2ad2f9afe92)
 - [Made in Japan XR Project メンター参加](https://madeinjapanxr.g-smash.co.jp/)
 - [#SmartGlassesCreativeLab CONNECT #0 主催。スマートグラスコミュニティ キックオフ(8/2)](https://x.com/iwaken71/status/2083936452182982816?s=20)
-- [鹿児島にてスマートグラス×コミュニティをテーマに登壇]()
+- 鹿児島にてスマートグラス×コミュニティをテーマに登壇
 - [Iwaken Lab.×ソニー コラボワークショップ(企画サポート・参加)](https://note.com/iwakenlab/n/nf2e575af0dcd)
+- 一般社団法人イワケンラボ設立 (4/2)
+- [ソーセージXRハッカソン メンター](https://prtimes.jp/main/html/rd/p/000000007.000166294.html)
+- [NoMaps 2026「DIVE INTO XR」展示](https://note.com/iwakenlab/n/nd46e98b4008f)
+- [NoMaps 2026 Student LT by Iwaken Lab.](https://iwakenlab.connpass.com/event/405505/)
+- [Inter BEE 2026 LBE展示 (with STYLY)](https://note.com/iwakenlab/n/n4ed6fcfd0eea)
+- [XR Kaigi 2026 Iwaken Lab.展示・若手XRクリエイターエリアとりまとめ](https://note.com/iwakenlab/n/n7c6963b31dfd)
+- [SIGGRAPH Asia 2026 BoF メンター](https://sa2026.conference-schedule.org/presentation/?id=bof_104&sess=sess245)
+- SIGGRAPH Asia 2026 Poster 2件 メンター ([IMMERSNAP](https://sa2026.conference-schedule.org/presentation/?id=pos_119&sess=sess170), [AR Guitar Session](https://sa2026.conference-schedule.org/presentation/?id=pos_158&sess=sess170))
+- [Made in Japan XR Project ローンチイベント (Sausage Project) メンター](https://prtimes.jp/main/html/rd/p/000000008.000166294.html)
+- World Jockey #1 参加
 
 2025年
 
@@ -308,7 +331,7 @@
 2021年以前
 - [UnrealEngine Engineer - XRKaigi2021基調講演](https://www.cyberhuman-productions.co.jp/works/xr-kaigi-2021/)
 - [UnrealEngine & XR Engineer - CA BASE NEXT](https://www.cyberhuman-productions.co.jp/works/ca-base-next/)
-- [Unity Enineer - HoloLensプレゼン](https://youtu.be/hMo4JAANi8w?t=856)
+- [Unity Engineer - HoloLensプレゼン](https://youtu.be/hMo4JAANi8w?t=856)
 - [UnrealEngine Engineer - CA BASE CAMP2021](https://www.cyberhuman-productions.co.jp/works/ca-base-camp-2021/)
 - [UnrealEngine Engineer - 2021年入社セレモニー](https://www.cyberhuman-productions.co.jp/works/202104ca/)
 - [UnrealEngine Engineer - MIYAVI Virtual Level 5.0: Synthesis シンセシス](https://www.cyberhuman-productions.co.jp/works/miyavi/)
